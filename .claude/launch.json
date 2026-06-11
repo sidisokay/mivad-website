@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mivad",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "5290"],
+      "port": 5290,
+      "cwd": "/Users/sidoku/SIDOKU/Claude/Figma/mivad-website"
+    }
+  ]
+}
